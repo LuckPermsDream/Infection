@@ -1,4 +1,4 @@
-# comcast
+# Infection
 
 ![alternative text](/docs/banner.png)
 
