@@ -1,14 +1,14 @@
-# gds_fdtd
+# comcast
 
 ![alternative text](/docs/banner.png)
 
-![codecov](https://codecov.io/gh/siepic/gds_fdtd/branch/main/graph/badge.svg)
-![build](https://github.com/siepic/gds_fdtd/actions/workflows/build_and_test.yml/badge.svg)
-![docs](https://github.com/siepic/gds_fdtd/actions/workflows/build_docs.yml/badge.svg)
-![jekyll](https://github.com/siepic/gds_fdtd/actions/workflows/jekyll-gh-pages.yml/badge.svg)
-![pypi](https://github.com/siepic/gds_fdtd/actions/workflows/python-publish.yml/badge.svg)
+![codecov](https://codecov.io/gh/siepic/comcast/branch/main/graph/badge.svg)
+![build](https://github.com/siepic/comcast/actions/workflows/build_and_test.yml/badge.svg)
+![docs](https://github.com/siepic/comcast/actions/workflows/build_docs.yml/badge.svg)
+![jekyll](https://github.com/siepic/comcast/actions/workflows/jekyll-gh-pages.yml/badge.svg)
+![pypi](https://github.com/siepic/comcast/actions/workflows/python-publish.yml/badge.svg)
 
-**gds_fdtd** is a minimal Python module to assist in setting up FDTD simulations for planar nanophotonic devices using FDTD solvers such as Tidy3D.
+**comcast** is a minimal Python module to assist in setting up FDTD simulations for planar nanophotonic devices using FDTD solvers such as Tidy3D.
 
 ## Features
 
@@ -20,21 +20,21 @@
 
 ## Installation
 
-You can install `gds_fdtd` using the following options:
+You can install `comcast` using the following options:
 
 ### Quick install (PyPI)
 
 ```bash
-pip install gds_fdtd
+pip install comcast
 ```
 
 ### Option: Basic Installation from source
 
-To install the core functionality of `gds_fdtd`, clone the repository and install using `pip`:
+To install the core functionality of `comcast`, clone the repository and install using `pip`:
 
 ```bash
-git clone git@github.com:mustafacc/gds_fdtd.git
-cd gds_fdtd
+git clone git@github.com:mustafacc/comcast.git
+cd comcast
 pip install -e .
 ```
 
@@ -43,8 +43,8 @@ pip install -e .
 For contributing to the development or if you need testing utilities, install with the dev dependencies:
 
 ```bash
-git clone git@github.com:mustafacc/gds_fdtd.git
-cd gds_fdtd
+git clone git@github.com:mustafacc/comcast.git
+cd comcast
 pip install -e .[dev]
 ```
 
@@ -77,5 +77,5 @@ pip install -e .[dev]
 If you've installed the `dev` dependencies, you can run the test suite with:
 
 ```bash
-pytest --cov=gds_fdtd tests
+pytest --cov=comcast tests
 ```
